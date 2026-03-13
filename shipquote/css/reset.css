@@ -1,0 +1,64 @@
+/* css/reset.css */
+
+/*
+ * Modern CSS Reset
+ * Removes browser default styles for consistent cross-browser rendering.
+ */
+
+ *,*::before, *::after {
+    box-sizing: border-box;
+ }
+
+ * {
+  margin: 0;
+  padding: 0;
+ }
+
+ html {
+  /* Prevents font size from changing on orientation change in iOS */
+  -webkit-text-size-adjust: 100%;
+
+ }
+
+ body {
+    /* Ensure body takes at least the full viewport height */
+    min-height:100vh;
+
+  /* Smoother font rendering*/
+  -webkit-font-smoothing: antialiased;/* Smoother font, removes jagged edges*/
+  -moz-osx-font-smoothing: grayscale;/* No subpixel rendering (uses individual color components (red, green, blue) within each pixel ) grayscale avoids color fringing or blurrines, usually preferred */
+ }
+
+/* Remove default list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Make images responsive by default */
+img, picture, video, canvas, svg {
+  display: block;/*Makes them behave as block elements (take full available width, stack vertically)*/
+  max-width: 100%; /*do not exeeds container w*/
+}
+
+/* Inherit fonts for form elements (browsers don't do this by default) */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* Remove default button styles */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Smooth anchor scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove text decoration from links */
+a {
+  text-decoration: none;
+  color: inherit;
+}

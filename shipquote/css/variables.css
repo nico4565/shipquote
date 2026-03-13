@@ -1,0 +1,117 @@
+/* css/variables.css */
+
+/*
+ * Design Tokens
+ * All visual constants defined here. Change a value once, update everywhere.
+ */
+
+:root {
+  /* ========== COLORS ========== */
+  
+  /* Primary */
+  --color-primary: #1a73e8;        /* Blue — main brand color */
+  --color-primary-dark: #1557b0;   /* Darker blue — hover states */
+  --color-primary-light: #e8f0fe;  /* Very light blue — backgrounds */
+
+  /* Neutral */
+  --color-white: #ffffff;
+  --color-off-white: #f8f9fa;      /* Slightly off-white — section backgrounds */
+  --color-gray-100: #f1f3f4;       /* Light gray — borders, dividers */
+  --color-gray-200: #e0e0e0;       /* Input borders */
+  --color-gray-300: #9aa0a6;       /* Placeholder text */
+  --color-gray-600: #5f6368;       /* Secondary text */
+  --color-gray-800: #3c4043;       /* Body text */
+  --color-gray-900: #202124;       /* Headings */
+  --color-black: #1a1a1a;          /* Near-black */
+
+  /* Feedback */
+  --color-success: #34a853;
+  --color-error: #ea4335;
+  --color-warning: #fbbc04;
+
+  /* ========== TYPOGRAPHY ========== */
+  
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+                 Roboto, Oxygen, Ubuntu, sans-serif;
+  
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-md: 1.125rem;   /* 18px */
+  --font-size-lg: 1.25rem;    /* 20px */
+  --font-size-xl: 1.5rem;     /* 24px */
+  --font-size-2xl: 2rem;      /* 32px */
+  --font-size-3xl: 2.5rem;    /* 40px */
+  --font-size-4xl: 3rem;      /* 48px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* ========== SPACING ========== */
+  
+  /*
+   * 4px base unit. All spacing is a multiple of 4px.
+   * This creates visual consistency (everything "snaps" to a grid).
+   */
+  --space-1: 0.25rem;    /* 4px */
+  --space-2: 0.5rem;     /* 8px */
+  --space-3: 0.75rem;    /* 12px */
+  --space-4: 1rem;       /* 16px */
+  --space-5: 1.25rem;    /* 20px */
+  --space-6: 1.5rem;     /* 24px */
+  --space-8: 2rem;       /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+
+  /* ========== LAYOUT ========== */
+
+  --container-max-width: 1120px;
+  --container-padding: var(--space-6);
+
+  /* ========== BORDERS ========== */
+  
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --border-width: 1px;
+  --border-color: var(--color-gray-200);
+
+  /* ========== SHADOWS ========== */
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  /* ========== TRANSITIONS ========== */
+  
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* ========== Z-INDEX SCALE ========== */
+  
+  --z-header: 100;
+  --z-modal: 200;
+  --z-tooltip: 300;
+
+  /* ========== BREAKPOINTS (for reference — used in media queries) ========== */
+  /*
+   * CSS variables can't be used in media queries directly.
+   * These are documented here for reference. Actual values go in @media rules.
+   *
+   * Mobile:  < 640px
+   * Tablet:  640px - 1023px
+   * Desktop: >= 1024px
+   */
+}

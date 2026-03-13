@@ -1,0 +1,68 @@
+/* css/layout.css */
+
+/* ========== BODY ========== */
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+  color: var(--color-gray-800);
+  background-color: var(--color-white);
+}
+
+/* ========== CONTAINER ========== */
+
+/*
+ * The container centers content and limits max width.
+ * Used inside header, main sections, and footer.
+ *
+ * note: This is like a "wrapper" — it prevents content
+ * from stretching edge-to-edge on wide monitors.
+ */
+.container {
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+}
+
+/* ========== TYPOGRAPHY ========== */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-gray-900);
+    line-height: var(--line-height-tight);
+    font-weight: var(--font-weight-bold);
+}
+
+h1 { font-size: var(--font-size-3xl); }
+h2 { font-size: var(--font-size-2xl); }
+h3 { font-size: var(--font-size-xl); }
+h4 { font-size: var(--font-size-lg); }
+
+/* Responsive heading sizes */
+@media (min-width: 1024px) {
+    h1 {font-size: var(--font-size-4xl);}
+    h2 {font-size: var(--font-size-3xl);}
+}
+
+p {
+    margin-bottom: var(--space-4);
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+/* ========== SECTIONS ========== */
+
+.section {
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-16);
+}
+
+.section-alt {
+    background-color: var;
+}
